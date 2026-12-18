@@ -62,7 +62,8 @@ wechat_shi_pin_hao_download/
 - 主程序：`wx_channels_download` v261123，MIT（见 `LICENSE`），
   [上游 Releases](https://github.com/ltaoo/wx_channels_download/releases)。
 - `ffmpeg.exe`：来自 [`imageio-ffmpeg` 0.8.2](https://pypi.org/project/imageio-ffmpeg/) 附带的
-  FFmpeg v9.0.2 Windows 静态构建（含 libmp3lame，属于 GPL 构建）。
-  该二进制按 GPL 分发，源码与许可证见 [FFmpeg 官网](https://ffmpeg.org/legal.html)。
+  FFmpeg v9.0.2 Windows 静态构建（`9.0.2-essentials_build-www.gyan.dev`，含 libmp3lame，GPL 构建）。
+  构建来源见 [gyan.dev FFmpeg Builds](https://www.gyan.dev/ffmpeg/builds/)，
+  源码与许可证见 [FFmpeg 官网](https://ffmpeg.org/legal.html)。
   为规避 GitHub 单文件 100 MB 上限，仓库内存的是 `assets/ffmpeg.zip`，由 `setup.bat` 解压。
 - 文档与脚本由本仓库整理，记录了一次完整实战（含三个清晰度档位的实测数据与音频失败原因）。

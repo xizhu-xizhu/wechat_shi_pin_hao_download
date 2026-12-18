@@ -17,5 +17,6 @@ Get-FileHash .\assets\wx_video_download_v261123_windows_x86_64.zip -Algorithm SH
 官方分发包的校验值与 `assets/wx_video_download_checksums.txt`（上游 v261123 release 附带）中
 `wx_video_download_v261123_windows_x86_64.zip` 一行一致，可用于确认程序未被篡改。
 
-`setup.bat` 解压 `assets/ffmpeg.zip` 后得到的 `ffmpeg.exe`（105,423,872 字节，FFmpeg v9.0.2）
+`setup.bat` 解压 `assets/ffmpeg.zip` 后得到的 `ffmpeg.exe`
+（105,423,872 字节，FFmpeg `9.0.2-essentials_build-www.gyan.dev`）
 不直接入库，因为 GitHub 对单个文件有 100 MB 上限。
