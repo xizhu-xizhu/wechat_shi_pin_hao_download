@@ -1,0 +1,15 @@
+# 运行时数据：包含浏览历史、decode_key 等隐私信息，切勿提交
+data.db
+data.db-shm
+data.db-wal
+cache/
+*.log
+*.tmp
+downloads/
+
+# setup.bat 从 assets/ffmpeg.zip 解压生成，不重复入库
+ffmpeg.exe
+
+# Windows
+Thumbs.db
+Desktop.ini
