@@ -13,11 +13,14 @@
    git clone https://github.com/xizhu-xizhu/wechat_shi_pin_hao_download.git
    ```
    或在仓库页面点 **Code → Download ZIP** 并解压。
-2. 双击 `setup.bat`：解压出 `ffmpeg.exe`（音频导出要用），并自检文件。
-3. 双击 `run.bat`（自动请求管理员权限），或右键 `wx_video_download.exe` → **以管理员身份运行**；
+2. 双击 `run.bat`：自动请求管理员权限、**自动解压 `ffmpeg.exe` 并加入 PATH**、启动工具；
    看到"代理服务启动成功"后保持窗口开着。
-4. 在 PC 微信里打开想保存的视频号视频，播放几秒后暂停，点页面上多出来的"下载"按钮。
-5. 用完在工具窗口按 **Ctrl+C** 退出（不要直接关窗口，否则系统代理可能残留）。
+   （`setup.bat` 是可选的自检脚本，只想提前解压 ffmpeg 时才需要跑。）
+3. 在 PC 微信里打开想保存的视频号视频，播放几秒后暂停，点页面上多出来的"下载"按钮。
+4. 用完在工具窗口按 **Ctrl+C** 退出（不要直接关窗口，否则系统代理可能残留）。
+
+> `ffmpeg.exe` 是"下载音频/mp3"的必需组件。换到新目录、重新 clone 或重新解压 ZIP 后，
+> 也要从**那个新目录**启动 `run.bat`，它会自动再把 ffmpeg 准备好。
 
 详细步骤见下方文档。
 
@@ -35,8 +38,8 @@
 wechat_shi_pin_hao_download/
 ├── README.md                 本文件
 ├── CHECKSUMS.md              文件校验值
-├── setup.bat                 首次运行：解压 ffmpeg + 自检
-├── run.bat                   一键以管理员权限启动
+├── setup.bat                 可选：提前解压 ffmpeg + 自检
+├── run.bat                   一键启动：自检/解压 ffmpeg、提权、注入 PATH
 ├── wx_video_download.exe     主程序（v261123 Windows x86_64）
 ├── config.yaml               默认配置（下载目录、代理端口等）
 ├── LICENSE                   上游项目 MIT 许可证
@@ -65,5 +68,6 @@ wechat_shi_pin_hao_download/
   FFmpeg v9.0.2 Windows 静态构建（`9.0.2-essentials_build-www.gyan.dev`，含 libmp3lame，GPL 构建）。
   构建来源见 [gyan.dev FFmpeg Builds](https://www.gyan.dev/ffmpeg/builds/)，
   源码与许可证见 [FFmpeg 官网](https://ffmpeg.org/legal.html)。
-  为规避 GitHub 单文件 100 MB 上限，仓库内存的是 `assets/ffmpeg.zip`，由 `setup.bat` 解压。
+  为规避 GitHub 单文件 100 MB 上限，仓库内存的是 `assets/ffmpeg.zip`，
+  由 `run.bat`（或 `setup.bat`）自动解压，并在启动时把项目目录加入 PATH。
 - 文档与脚本由本仓库整理，记录了一次完整实战（含三个清晰度档位的实测数据与音频失败原因）。
